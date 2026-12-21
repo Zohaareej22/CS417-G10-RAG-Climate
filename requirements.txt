@@ -7,3 +7,5 @@ pypdf
 numpy
 pandas
 requests
+matplotlib
+gradio
