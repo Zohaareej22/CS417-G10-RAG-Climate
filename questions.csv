@@ -12,8 +12,8 @@ id,category,question_style,question,answer,doc,page,keyword
 11,Factual,Paraphrased,What proportion of monitored High-Mountain Asia glaciers exhibited continued mass loss during 2023/2024?,23 out of 24 glaciers,wmo_state_of_climate_asia_2024,10,23 out of 24 glaciers
 12,Factual,Lexical,Which precipitation record did Pakistan register in April 2024 according to the WMO report?,Its wettest April on record,wmo_state_of_climate_asia_2024,18,wettest April on record
 13,Numerical,Lexical,How many named tropical cyclones developed over the western North Pacific and South China Sea in 2024?,26,wmo_state_of_climate_asia_2024,15,26 named tropical cyclones
-14,Numerical,Paraphrased,What was the reported death toll of the late-September 2024 floods and landslides in Nepal?,At least 246 lives,wmo_state_of_climate_asia_2024,23,at least 246
-15,Factual,Paraphrased,What distinguishes the 2024 marine heatwave season in Asia from previous years?,Record-high marine heatwave extent since records began in 1993,wmo_state_of_climate_asia_2024,20,record high in MHW extent
+14,Numerical,Paraphrased,What was the reported death toll of the late-September 2024 floods and landslides in Nepal?,At least 246 lives,wmo_state_of_climate_asia_2024,24,at least 246
+15,Factual,Paraphrased,What distinguishes the 2024 marine heatwave season in Asia from previous years?,Record-high marine heatwave extent since records began in 1993,wmo_state_of_climate_asia_2024,19,record high in MHW extent
 16,Factual,Paraphrased,What was the geographic coverage of the Balochistan Drought Needs Assessment in terms of districts?,14 drought-affected districts,iom_balochistan_drought_needs_2019,3,fourteen (14) drought affected districts
 17,Factual,Lexical,Which international agency leads the Natural Disasters Consortium that conducted the assessment?,International Organization for Migration (IOM),iom_balochistan_drought_needs_2019,3,led by the International Organization for Migration
 18,Numerical,Paraphrased,What was the realised household sample size of the drought needs assessment?,"4,918 households",iom_balochistan_drought_needs_2019,11,"4,918 households were interviewed"
